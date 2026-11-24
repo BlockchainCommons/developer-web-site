@@ -210,6 +210,10 @@ At this point you should have seeds that you know are interoperable thanks to th
 9. Test a two-of-three group, 2-of-3 share sharding, and import with a few different combination of two shares from two different groups, such as: A1A2B1B2, A2A3C2C3, and A1A3B2B3.
 10. Figure out what other metadata you'd like to include, such as seed name, seed creation date, and notes. Export your seed with this metadata, shard, and reconstruct.
 
+## Why Not Use SLIP-39?
+
+See our [separate page](/sskr/slip-39/) for SLIP-39's interoperability problems.
+
 ## Videos
 
 <table width="100%">
