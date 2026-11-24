@@ -89,7 +89,7 @@ depicted by the ever-insightful Randall Munroe:
 
 ![](https://imgs.xkcd.com/comics/standards.png)
 
-In the case of SSKR we felt that the creation of a new specification
+In the case of SSKR, we felt that the creation of a new specification
 for Shamir's Secret Sharing was critical due to problems that we
 identified with the previous implementations, primarily SLIP-39, which
 we discovered [did not round trip with
@@ -104,11 +104,17 @@ Seeing the need for a new specification that roundtripped with BIP-39
 also allowed the possibility for expansion, which permitted us to
 introduce two-level shares as a major new feature.
 
+### What are the Problems with SLIP-39?
+
+For more, see our ["Why Not SLIP-39?"](/sskr/slip-39/) page.
+
 ## SSKR Words
 
 ### What are Bytewords?
 
-SSKR shares can be output as
+SSKR defines a CBOR binary encoding for its shares.
+
+That CBOR can be output as
 [Bytewords](https://github.com/BlockchainCommons/Research/blob/master/papers/bcr-2020-012-bytewords.md),
 which is a specification for outputting encoded binary data as English
 words.

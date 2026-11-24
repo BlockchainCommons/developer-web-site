@@ -362,6 +362,8 @@ sskr:
       url: /sskr/
     - title: "SSKR FAQ"
       url: /sskr/faq/
+    - title: "Why Not SLIP-39?"
+      url: /sskr/slip-39/
     - title: "SSKR Lexicon"
       url: /sskr/lexicon/
     - title: "SSKR Test Vectors"

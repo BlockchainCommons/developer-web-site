@@ -255,6 +255,7 @@ At this point you should have seeds that you know are interoperable thanks to th
 **Developer Resources:**
 
 * [**Developer FAQ**](/sskr/faq/)
+* [**Why Not SLIP-39?**](/sskr/slip-39/)
 * [**Test Vectors**](/sskr/vectors/)
 * [**Using URs for SSKR**](/ur/sskr/)
 * [**Using Gordian Envelope**](/envelope/)
