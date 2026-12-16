@@ -83,12 +83,21 @@ However, with AI now able to throw everything at the wall in its tests of a vari
 
 ## How Does PQC Work?
 
-PQC relies on new one-way functions that are not believed to be susceptible to the computational advantages of quantum computers. Some of the first algorithms to be standardized (and the ones that Blockchain Commons currently supports) were lattice-based. They depend on the complexity and size of mathematical lattices and tend to focus one of two trapdoor functions: Learning with Errors (which requires the discovery of a vector used to generate another vector with errors) or Shortest Integer Solutions (which require finding the shortest non-zero vector in a lattice). The math goes beyond the scope of this article; all that's important to know is that these particular one-way functions are believed to be resistant to quantum computing techniques while traditional cryptographic one-way functions are not. 
+PQC relies on new one-way functions that are not believed to be susceptible to the computational advantages of quantum computers. Some of the first algorithms to be standardized (and the ones that Blockchain Commons currently supports) were lattice-based. These are carried out on grids (mathematical lattices) with connections between points on the grid (vectors). They depend on the complexity and size of the lattices and tend to focus on one of two trapdoor functions: Learning with Errors (which requires the discovery of a vector used to generate another vector with errors) or Shortest Integer Solutions (which require finding the shortest non-zero vector in a lattice). The math goes beyond the scope of this article; all that's important to know is that these particular one-way functions are believed to be resistant to quantum computing techniques while traditional cryptographic one-way functions are not. 
 
-[explanation]
-[ML-DSA (Dilithium), ML-KEM (Kyber)]
+To date, four PQC algorithms have been standardized by NIST:
 
-Other Pages?
-[Additional Q&A Page?]
-[Envelope, GSTP, a page showing their use if possible]
+**ML-KEM** (previously Kyber) is a Lattice-based "key encapsulation" method, which generates a secret key and transmits it in a safe ("encapsulated") manner. It's intended as NIST's foundation for post-quantum encryption.
 
+**ML-DSA** (Previously Dilithium) is a Lattice-based "digital signature" algorithm, which allows a private key to sign a message in a way that it's provably associated with a public key. It's intended as NIST's foundation for post-quantum signing.
+
+**SLH-DSA** (previously SPHINCS) is a second "digital signature" algorithm, intended as a backup if problems emerge with ML-DSA. Instead of Lattices, it depends on hashes for its one-way functions.
+
+**FN-DSA** (previously Falcon) is another "digital signature" algorithm that also uses Lattices, but is more compact than ML-DSA.
+
+_Blockchain Commons has integrated ML-KEM and ML-DSA into our Envelope and GSTP technology. See ["PQC at Blockchain Commons"](/pqc/envelope/) for more._
+
+## PQC Links
+
+* [**PQC Q&A**](/pqc/faq/)
+* [**PQC at Blockchain Commons**](/pqc/envelope/)
