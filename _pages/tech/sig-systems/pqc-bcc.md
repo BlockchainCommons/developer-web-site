@@ -69,7 +69,31 @@ envelope decrypt -r $MLKEMPRV $KEMSEED | envelope format
 
 ### PQC Signing in Envelope
 
-MLDSA=$(envelope generate keypairs --signing mldsa44)
+Envelope can also generate ML-DSA keypairs for signing:
+```sh
+read -r MLDSAPRV MLDSAPUB <<< $(envelope generate keypairs --signing mldsa44)
+```
+
+Say you had an official message you wanted to sign:
+```sh
+OFFICIALENVELOPE=$(envelope subject type string "This is an official message.")
+```
+
+You could do so with your private ML-DSA key:
+```sh
+SIGNEDOFFICIALENVELOPE=$(envelope sign --signer $MLDSAPRV $OFFICIALENVELOPE)
+
+envelope format $SIGNEDOFFICIALENVELOPE
+
+| "This is an official message." [
+|     'signed': Signature(MLDSA44)
+| ]
+```
+A recipient could then verify with your public ML-DSA key:
+```
+envelope verify --silent --verifier $MLDSAPUB $SIGNEDOFFICIALENVELOPE
+```
+(No response means success.)
 
 ### PQC Signing with SSH
 
