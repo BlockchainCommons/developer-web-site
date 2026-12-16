@@ -25,7 +25,15 @@ Traditional public-key cryptography tends to depend on the difficulty of either 
 
 > 🟰 **Example.** 10,147 is the sum of 73 and 139. For much larger prime numbers it's easy to multiple 73x139 to get 10,147, but it's hard to decompose 10,147 into 73 and 139.
 
-Enter quantum computers, which use quantum phenomenon such as superposition and entanglement. They've been proven to work in very small deployments, and if they can bootstrap up to very large deployments, they will be able to solve those one-way functions much easier. This puts traditional cryptography in danger, but not immediately. (As of late 2026, the largest physical qubit deployment for a quantum computer was a bit of 1,000 and it's been estimated that somewhere between 100,000 and a million qubits are required to crack traditional cryptography.) Prior to late 2026, the NSA therefore recommended transitioning to PQC cryptography no later than 2030 or 2031.
+Enter quantum computers, which use quantum phenomenon such as superposition and entanglement. They've been proven to work in very small deployments, and if they can bootstrap up to very large deployments, they will be able to solve those one-way functions much easier using a quantum algorithm called Shor's Algorithm. This puts traditional cryptography in danger, but not immediately. (As of late 2026, the largest physical qubit deployment for a quantum computer was a bit of 1,000 and it's been estimated that somewhere between 100,000 and a million qubits are required to crack traditional cryptography.) Prior to late 2026, the NSA therefore recommended transitioning to PQC cryptography no later than 2030 or 2031.
 
 ### What is PQC Even More Important Today?
+
+On December 2, 2026, the NSA issued a new statement suggesting that developers "immediately accelerate" the transition to PQC. This was the result of undisclosed discovered made by AI companies that "impact the security of some cryptographic systems currently in use." Though they said it was not an immediate threat, they highlighted the fact that adversaries were collecting encrypted information now for decryption when a breakthrough did occur, suggesting that it was near enough that today's encrypted information would still be relevant at that future time.
+
+### What Are the Dangers of PQC?
+
+The biggest issue with the PQC algorithms themselves is that they're very new and so haven't had the decades of testing that existing algorithms have. The PQC algorithms that have been standardized by NIST in the US were created in the late '10s and standardized in the '20s (with the latter process still ongoing).
+
+However, with AI now able to throw everything at the wall in its tests of a variety of algorithms, that chronological difference may not matter. If there are flaws in any algorithm, they're likely to be exposed by AI at this point.
 
