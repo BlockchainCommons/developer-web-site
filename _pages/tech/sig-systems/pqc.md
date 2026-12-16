@@ -17,6 +17,50 @@ sidebar:
     - technology
 ---
 
+
+<div class="hexline hexgrid71">
+  <div class="hex11 opaqued">
+    <a href="https://learningfrost.blockchaincommons.com/">
+      <img src="/assets/badges/learning-frost.png">
+    </a>
+  </div>  
+  <div class="hex21 opaqued">
+    <a href="/frost/">
+      <img src="/assets/badges/frost.png">
+    </a>
+  </div>
+  <div class="hex12top">
+    <a href="/signatures/">
+      <img src="/assets/badges/cat-sig-half.png">
+    </a>
+  </div>
+  <div class="hex31 opaqued">
+    <a href="/musig/">
+      <img src="/assets/badges/musig.png">
+    </a>
+  </div>  
+  <div class="hex41 highlighted">
+    <a href="/pqc/">
+      <img src="/assets/badges/pqc.png">
+    </a>
+  </div>
+  <div class="hex51 opaqued">
+    <a href="/open-integrity/">
+      <img src="/assets/badges/open-integrity.png">
+    </a>
+  </div>
+  <div class="hex61 opaqued">
+    <a href="/open-integrity/forge/">
+      <img src="/assets/badges/open-integrity-forge.png">
+    </a>
+  </div>
+  <div class="hex71 opaqued">
+    <a href="/provemark/">
+      <img src="/assets/badges/provenance-marks.png">
+    </a>
+  </div>
+</div>
+
 _Post-Quantum Cryptography (PQC) is a next-generation of cryptography that will allow the encryption of data and the use of private-key signatures even after quantum computing makes it possible to break traditional cryptographic techniques._
 
 ## Why is PQC Important?
