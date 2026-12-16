@@ -21,6 +21,52 @@ _Blockchain Commons has been working
 
 ## PQC and Envelope
 
+[Envelope](/envelope/), Blockchain Commons' smart-data storage system supports PQC for both encryption and signatures. This functionality is demonstrated in the [envelope-cli for Rust](https://github.com/BlockchainCommons/bc-envelope-cli-rust).
+
+### PQC Encryption in Envelope
+
+Encryption keys can be generated as `mlkem512`, `mlkem768`, or `mlkem1024`, referring to the three levels of "increasing security strength and decreasing performance".
+
+The `envelope-cli` can generate `ur:crypto-prvkeys` and `ur:crypto-pubkeys`:
+
+```sh
+read -r MLKEMPRV MLKEMPUB <<< $(envelope generate keypairs --encryption mlkem512)
+```
+
+Now say you had an envelope containing a seed that you wanted to send to the owner of that key pair.
+
+```sh
+SEEDENVELOPE=$(envelope generate seed | envelope subject type ur)
+```
+
+You can encrypt it with their public ML-KEM key:
+```sh
+KEMSEED=$(envelope encrypt -r $MLKEMPUB $SEEDENVELOPE)
+```
+Envelope actually creates an ephemeral sender agreement key pair, encrypts the envelope's subject with the public key using ChaCha20-Poly1305, then encrypts the keypair with the public ML-KEM key, as a `SealedMessage`. (This allows the use of "permits", where the symmetric key, and therefore the overall envelope, can be encrypted in a number of different ways without having to encrypt the entire envelope with those different methods.) See the research papers on [Sealed Messages](https://github.com/BlockchainCommons/Research/blob/master/papers/bcr-2023-011-public-key-crypto.md#sealed-message-urcrypto-sealed) and [Encryption](https://github.com/BlockchainCommons/Research/blob/master/papers/bcr-2022-001-encrypted-message.md).
+
+```sh
+envelope format $KEMSEED
+
+| ENCRYPTED [
+|     'hasRecipient': SealedMessage(MLKEM512)
+| ]
+```
+
+The owner of the private ML-KEM key can then recover it:
+
+```sh
+envelope decrypt -r $MLKEMPRV $KEMSEED | envelope format
+
+| Seed [
+|     'hasRecipient': SealedMessage(MLKEM512)
+| ]
+```
+
+### PQC Signing in Envelope
+
+MLDSA=$(envelope generate keypairs --signing mldsa44)
+
 ## PQC and GSTP
 
 ## PQC and URs
