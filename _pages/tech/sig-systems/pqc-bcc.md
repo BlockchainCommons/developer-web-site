@@ -17,11 +17,15 @@ sidebar:
     - technology
 ---
 
-_Blockchain Commons has been working
+_Blockchain Commons first recognized the increased need for PQC resources in late 2024. At the time we worked to support 
 
 ## PQC and Envelope
 
 [Envelope](/envelope/), Blockchain Commons' smart-data storage system supports PQC for both encryption and signatures. This functionality is demonstrated in the [envelope-cli for Rust](https://github.com/BlockchainCommons/bc-envelope-cli-rust).
+
+### ChaChaPoly in Envelope
+
+Envelope's foundational encryption algorithm is ChaCha20-Poly1305, an AEAD (authenticated encryption) algorithm that is currently considered Quantum safe. Grover's algorithm, a quantum search algorithm, weakens its security by approximately halving the number of security bits.
 
 ### PQC Encryption in Envelope
 
@@ -66,6 +70,8 @@ envelope decrypt -r $MLKEMPRV $KEMSEED | envelope format
 ### PQC Signing in Envelope
 
 MLDSA=$(envelope generate keypairs --signing mldsa44)
+
+### PQC Signing with SSH
 
 ## PQC and GSTP
 
