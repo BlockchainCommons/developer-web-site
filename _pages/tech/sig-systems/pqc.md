@@ -61,29 +61,29 @@ sidebar:
   </div>
 </div>
 
-_Post-Quantum Cryptography (PQC) is a next-generation of cryptography that will allow the encryption of data and the use of private-key signatures even after quantum computing makes it possible to break traditional cryptographic techniques._
+_Post-Quantum Cryptography (PQC) is a next-generation of cryptography that will allow the encryption of data and the use of private-key signatures even after quantum computers makes it possible to break traditional cryptographic techniques._
 
 ## Why is PQC Important?
 
-Traditional public-key cryptography tends to depend on the difficulty of either factoring large numbers into prime numbers or being able to discover an exponent in an equation calculated across a finite field. They're both one-way (or trap-door) functions, which means that calculating in one direction is easy and calculating in the other direction is very hard. Their security depends on the use of very large prime numbers. If you do the prime numbers that fit into the equation, it's easy to get the result, but if you only have the result, it's very hard to get the prime numbers.
+Traditional public-key cryptography tends to depend on the difficulty of either factoring large numbers into their components or being able to discover an exponent in an equation calculated across a finite field. They're both one-way (or trap-door) functions, which means that calculating in one direction is easy and calculating in the other direction is very hard. Their security depends on the use of very large prime numbers. If you know the prime numbers that fit into the equation, it's easy to get the result, but if you only have the result, it's very hard to get the prime numbers.
 
-> 🟰 **Example.** 10,147 is the sum of 73 and 139. For much larger prime numbers it's easy to multiple 73x139 to get 10,147, but it's hard to decompose 10,147 into 73 and 139.
+> 🟰 **Example.** 10,147 is the product of 73 and 139. It's easier to multiple 73x139 to get 10,147 than it is to decompose 10,147 into 73 and 139. This is even more true for much larger prime numbers.
 
-Enter quantum computers, which use quantum phenomenon such as superposition and entanglement. They've been proven to work in very small deployments, and if they can bootstrap up to very large deployments, they will be able to solve those one-way functions much easier using a quantum algorithm called Shor's Algorithm. This puts traditional cryptography in danger, but not immediately. (As of late 2026, the largest physical qubit deployment for a quantum computer was a bit of 1,000 and it's been estimated that somewhere between 100,000 and a million qubits are required to crack traditional cryptography.) Prior to late 2026, the NSA therefore recommended transitioning to PQC cryptography no later than 2030 or 2031.
+Enter quantum computers, which use quantum phenomenon such as superposition and entanglement. They've been proven to work in very small deployments, and if they can bootstrap up to very large deployments, they will be able to solve those one-way functions much easier than traditional methods using a quantum algorithm called Shor's Algorithm. This puts traditional cryptography in danger, but not immediately. (As of late 2026, the largest physical qubit deployment for a quantum computer was just over 1,000 qubits and it's been estimated that somewhere between 100,000 and a million qubits are required to crack traditional cryptography.) Prior to late 2026, the NSA therefore recommended transitioning to PQC cryptography no later than 2030 or 2031.
 
 ### What is PQC Even More Important Today?
 
-On December 2, 2026, the NSA issued a new statement suggesting that developers "immediately accelerate" the transition to PQC. This was the result of undisclosed discovered made by AI companies that "impact the security of some cryptographic systems currently in use." Though they said it was not an immediate threat, they highlighted the fact that adversaries were collecting encrypted information now for decryption when a breakthrough did occur, suggesting that it was near enough that today's encrypted information would still be relevant at that future time.
+On December 2, 2026, the NSA issued a new statement suggesting that developers "immediately accelerate" the transition to PQC. This was the result of undisclosed discoveries made by AI companies that "impact the security of some cryptographic systems currently in use." Though the NSA said it was not an immediate threat, they highlighted the fact that adversaries were collecting encrypted information now for decryption when a breakthrough did occur, suggesting that it was near enough that today's encrypted information would still be relevant at that future time.
 
 ### What Are the Dangers of PQC?
 
-The biggest issue with the PQC algorithms themselves is that they're very new and so haven't had the decades of testing that existing algorithms have. The PQC algorithms that have been standardized by NIST in the US were created in the late '10s and standardized in the '20s (with the latter process still ongoing)—though the mathematical work sometimes dates further back, with lattice-based cryptography as an example dating back to 1996, with robust and tested cryptographic systems using lattices dating back to 2005.
+The biggest issue with the PQC cryptography systems is that they're very new and so haven't had the decades of testing that existing algorithms have. The PQC algorithms that have been standardized by NIST in the US were created in the late '10s and standardized in the '20s (with the latter process still ongoing)—though the mathematical work sometimes dates further back, with lattice-based cryptography as an example dating back to 1996, with robust and tested cryptographic systems using lattices dating back to 2005.
 
-Beyond that, with AI now able to throw everything at the wall in its tests of a variety of algorithms, that chronological difference may not matter. If there are flaws in any algorithm, they're likely to be exposed by AI at this point.
+However, with AI now able to throw everything at the wall in its tests of a variety of algorithms, that chronological difference may not matter. If there are flaws in any algorithm, PQC or traditional, they're likely to be exposed by AI at this point.
 
 ## How Does PQC Work?
 
-PQC relies on new one-way functions that are not susceptible to quicker computation by quantum computers. Some of the first algorithms to be standardized (and the ones that Blockchain Commons currently supports) were lattice-based. 
+PQC relies on new one-way functions that are not believed to be susceptible to the computational advantages of quantum computers. Some of the first algorithms to be standardized (and the ones that Blockchain Commons currently supports) were lattice-based. They depend on the complexity and size of mathematical lattices and tend to focus one of two trapdoor functions: Learning with Errors (which requires the discovery of a vector used to generate another vector with errors) or Shortest Integer Solutions (which require finding the shortest non-zero vector in a lattice). The math goes beyond the scope of this article; all that's important to know is that these particular one-way functions are believed to be resistant to quantum computing techniques while traditional cryptographic one-way functions are not. 
 
 [explanation]
 [ML-DSA (Dilithium), ML-KEM (Kyber)]
