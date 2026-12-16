@@ -43,7 +43,7 @@ You can encrypt it with their public ML-KEM key:
 ```sh
 KEMSEED=$(envelope encrypt -r $MLKEMPUB $SEEDENVELOPE)
 ```
-Envelope actually creates an ephemeral sender agreement key pair, encrypts the envelope's subject with the public key using ChaCha20-Poly1305, then encrypts the keypair with the public ML-KEM key, as a `SealedMessage`. (This allows the use of "permits", where the symmetric key, and therefore the overall envelope, can be encrypted in a number of different ways without having to encrypt the entire envelope with those different methods.) See the research papers on [Sealed Messages](https://github.com/BlockchainCommons/Research/blob/master/papers/bcr-2023-011-public-key-crypto.md#sealed-message-urcrypto-sealed) and [Encryption](https://github.com/BlockchainCommons/Research/blob/master/papers/bcr-2022-001-encrypted-message.md).
+Envelope actually creates an ephemeral sender agreement key pair, encrypts the envelope's subject with the public key using ChaCha20-Poly1305, then encrypts the keypair with the public ML-KEM key, as a `SealedMessage`. (This allows the use of "permits", where the ephemeral key, and therefore the overall envelope, can be encrypted in a number of different ways without having to encrypt the entire envelope with those different methods.) See the research papers on [Sealed Messages](https://github.com/BlockchainCommons/Research/blob/master/papers/bcr-2023-011-public-key-crypto.md#sealed-message-urcrypto-sealed) and [Encryption](https://github.com/BlockchainCommons/Research/blob/master/papers/bcr-2022-001-encrypted-message.md).
 
 ```sh
 envelope format $KEMSEED
