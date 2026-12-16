@@ -33,7 +33,18 @@ On December 2, 2026, the NSA issued a new statement suggesting that developers "
 
 ### What Are the Dangers of PQC?
 
-The biggest issue with the PQC algorithms themselves is that they're very new and so haven't had the decades of testing that existing algorithms have. The PQC algorithms that have been standardized by NIST in the US were created in the late '10s and standardized in the '20s (with the latter process still ongoing).
+The biggest issue with the PQC algorithms themselves is that they're very new and so haven't had the decades of testing that existing algorithms have. The PQC algorithms that have been standardized by NIST in the US were created in the late '10s and standardized in the '20s (with the latter process still ongoing)—though the mathematical work sometimes dates further back, with lattice-based cryptography as an example dating back to 1996, with robust and tested cryptographic systems using lattices dating back to 2005.
 
-However, with AI now able to throw everything at the wall in its tests of a variety of algorithms, that chronological difference may not matter. If there are flaws in any algorithm, they're likely to be exposed by AI at this point.
+Beyond that, with AI now able to throw everything at the wall in its tests of a variety of algorithms, that chronological difference may not matter. If there are flaws in any algorithm, they're likely to be exposed by AI at this point.
+
+## How Does PQC Work?
+
+PQC relies on new one-way functions that are not susceptible to quicker computation by quantum computers. Some of the first algorithms to be standardized (and the ones that Blockchain Commons currently supports) were lattice-based. 
+
+[explanation]
+[ML-DSA (Dilithium), ML-KEM (Kyber)]
+
+Other Pages?
+[Additional Q&A Page?]
+[Envelope, GSTP, a page showing their use if possible]
 
