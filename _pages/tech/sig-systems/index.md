@@ -5,12 +5,15 @@ header:
   overlay_filter: "0.35"
   overlay_image: /assets/headers/tech-sigsystem.jpg
   og_image: /assets/images/bc-card.jpg
-title: Signatures System Technologies
+title: Signatures & Cryptography Technologies
 tagline: Validating Identities & Sequences
 hide_description: true
 classes:
   - wide
 permalink: /signatures/
+redirected_from:
+  - /crypto/
+  - /cryptography/
 sidebar:
   nav:
     - signatures
@@ -40,8 +43,8 @@ sidebar:
     </a>
   </div>  
   <div class="hex41">
-    <a href="/cloudflare-passkey/">
-      <img src="/assets/badges/cloudflare-passkey.png">
+    <a href="/pqc/">
+      <img src="/assets/badges/pqc/">
     </a>
   </div>
   <div class="hex51">
@@ -61,7 +64,7 @@ sidebar:
   </div>
 </div>
 
-_Signature technologies allow users to prove control of a private key
+_Cryptography allows you to prove that you hold a secret. For signature technologies, that's proof of the control of a private key
 and therefore prove that the holder of a key agreed to
 something. They've traditionally been used for identity authentication
 and contract signing. But new threshold-based signature schemes such
@@ -75,14 +78,15 @@ security because they can sign for keys that don't currently exist in
 a single form (making them less prone to compromise, while the use of
 thresholds also makes them less prone to loss)._
 
-## ![](/assets/badges/cloudflare-passkey.png) Cloudflare Passkey
+## ![](/assets/badges/pqc.png) Post-Quantum Cryptogrpahy (PQC)
 
-**Passkey Identity.** A passkey-only identity system, meant
-to improve the diversity of authentication, for use with web apps, built on Cloudflare Workers and Durable Objects.
+**Cryptography Systems.** Traditional cryptography systems depended
+on prime-number factorization or the discrete logarithm problem. But new
+one-way functions are required to resist quantum computers.
 
 For more see:
 
-* [**Cloudflare Passkey**](/cloudflare-passkey/)
+* [**PQC**](/pqc/)
 
 ## ![](/assets/badges/frost.png) FROST
 
