@@ -218,6 +218,10 @@ https://developer.blockchaincommons.com/assets/badges/permits.png
 
 https://developer.blockchaincommons.com/assets/badges/playgrounds.png
 
+## [![](/assets/badges/pqc.png)](/assets/badges/pqc.png) Post-Quantum Cryptography (PQC)
+
+https://developer.blockchaincommons.com/assets/badges/pqc.png
+
 ## [![](/assets/badges/provenance-marks.png)](/assets/badges/provenance-marks.png) Provenance Marks
 
 https://developer.blockchaincommons.com/assets/badges/provenance-marks.png
