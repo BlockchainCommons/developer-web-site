@@ -74,6 +74,8 @@ Envelope can also generate ML-DSA keypairs for signing:
 read -r MLDSAPRV MLDSAPUB <<< $(envelope generate keypairs --signing mldsa44)
 ```
 
+Again, there are multiple options for different security levels: `mldsa44`, `mldsa65`, and `mldsa87`.
+
 Say you had an official message you wanted to sign:
 ```sh
 OFFICIALENVELOPE=$(envelope subject type string "This is an official message.")
@@ -97,7 +99,51 @@ envelope verify --silent --verifier $MLDSAPUB $SIGNEDOFFICIALENVELOPE
 
 ### PQC Signing with SSH
 
+As of OpenSSH 10.6 (released in October 2026), SSH now support the generation of ML-DSA signing keys:
+
+```sh
+ssh-keygen -t mldsa44-ed25519
+
+| Generating public/private mldsa44-ed25519 key pair.
+```
+
+Checking the fingerprint verifies the creation:
+```sh
+ssh-keygen -lf ~/.ssh/id_mldsa44_ed25519
+
+| 512 SHA256:j4vE5yPKha0Rsbh7JZGpZGEKTcjLfuPFd51VhgbMhpU ShannonA@Shannons-MacBook-Pro.local (MLDSA44-ED25519)
+```
+
+### Gordian Envelope Signing is Crypto-Agnostic
+
+Fundamentally, signatures and encryption in Gordian Envelope is crypto-agnostic. Blockchain Commons offers several options, including traditional and PQC options. For example, signatures include not just ECDSA and ML-DSA, but also Ed25519, Schnorr, and SSH. The intent is to alloow developers and users to make their own choices, and to also future proof the whole system, so that developers can easily add new options in the future.
+
 ## PQC and GSTP
+
+In late 2024, we worked with [Foundation Devices](https://foundation.xyz/) to expand our Envelope-based [GSTP](https://developer.blockchaincommons.com/envelope/gstp/) communication methodology to incorporate PQC. Because PQC algorithms have large keys and are slow, we adopted a hybrid approach, where ML-KEM was used for key exchange, then ChaChaPoly was used for encryption, with each packet still being supported with an ML-DSA signature.
+
+The following presentations offer more details:
+
+<table width="100%">
+  <tr>
+    <td width="640px">
+
+     <b>Blockchain Commons Presentation:</b><br>
+
+<a href="/assets/pdfs/202503-pqc-bc.pdf"><img src="/assets/pdfs/202503-pqc-bc-8.jpg" style="border:2px solid white"></a>
+
+    </td>
+    <td width="640px">
+
+     <b>QuantumLink Presentation:</b><br>
+
+<a href="/assets/pdfs/202503-quantumlink.pdf"><img src="/assets/pdfs/202503-quantumlink-22.jpg" style="border:2px solid white"></a>
+
+    </td>
+  </tr>
+</table>
+
+GSTP is available as a [Rust](https://github.com/BlockchainCommons/gstp-rust) and [TypeScript](https://github.com/BlockchainCommons/bc-gstp-ts) libraries.
 
 ## PQC and URs
 
