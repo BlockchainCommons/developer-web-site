@@ -44,7 +44,7 @@ sidebar:
   </div>  
   <div class="hex41">
     <a href="/pqc/">
-      <img src="/assets/badges/pqc/">
+      <img src="/assets/badges/pqc.png">
     </a>
   </div>
   <div class="hex51">
