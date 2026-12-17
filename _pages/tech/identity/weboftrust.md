@@ -10,9 +10,10 @@ tagline: Peer-to-Peer Interactions
 hide_description: true
 classes:
   - wide
-permalink: /identity/attestations/
+permalink: /identity/weboftrust/
 redirect_from:
-  - /identity/attestation/
+  - /identity/web-of-trust/
+  - /identity/rwot/
 sidebar:
   nav:
     - attestations
