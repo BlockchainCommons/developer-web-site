@@ -20,45 +20,55 @@ sidebar:
     - technology
 ---
 
-<div class="hexline hexgrid71">
-  <div class="hex11 opaqued">
-    <a href="https://learningfrost.blockchaincommons.com/">
-      <img src="/assets/badges/learning-frost.png">
-    </a>
-  </div>  
-  <div class="hex21 opaqued">
-    <a href="/frost/">
-      <img src="/assets/badges/frost.png">
+<div class="hexline hexgrid72">
+  <div class="hex11">
+    <a href="/ssi/">
+      <img src="/assets/badges/ssi.png">
     </a>
   </div>
   <div class="hex12top">
-    <a href="/signatures/">
-      <img src="/assets/badges/cat-sig-half.png">
+    <a href="/identity/">
+      <img src="/assets/badges/cat-identity-half.png">
+    </a>
+  </div>
+  <div class="hex21 opaqued">
+    <a href="/xid/">
+      <img src="/assets/badges/xid.png">
     </a>
   </div>
   <div class="hex31 opaqued">
-    <a href="/musig/">
-      <img src="/assets/badges/musig.png">
+    <a href="/identity/attestations/">
+      <img src="/assets/badges/attestations.png">
     </a>
-  </div>  
-  <div class="hex41 highlighted">
-    <a href="/cloudflare-passkey/">
-      <img src="/assets/badges/cloudflare-passkey.png">
+  </div>
+  <div class="hex32 highlighted">
+    <a href="/cloudflake-passkey">
+      <img src="/assets/badges/cloudflake-passkey.png">
+    </a>
+  </div>
+  <div class="hex41 opaqued">
+    <a href="/identity/fair-witness/">
+      <img src="/assets/badges/fair-witness.png">
     </a>
   </div>
   <div class="hex51 opaqued">
-    <a href="/open-integrity/">
-      <img src="/assets/badges/open-integrity.png">
+    <a href="/cliques/">
+      <img src="/assets/badges/cliques.png">
     </a>
   </div>
-  <div class="hex61">
-    <a href="/open-integrity/forge/">
-      <img src="/assets/badges/open-integrity-forge.png">
+  <div class="hex52 opaqued">
+    <a href="/identity/weboftrust/">
+      <img src="/assets/badges/weboftrust.png">
     </a>
   </div>
+  <div class="hex61 opaqued">
+    <a href="/clubs/">
+      <img src="/assets/badges/clubs.png">
+    </a>
+  </div>  
   <div class="hex71 opaqued">
-    <a href="/provemark/">
-      <img src="/assets/badges/provenance-marks.png">
+    <a href="/identity/ppp/">
+      <img src="/assets/badges/ppp.png">
     </a>
   </div>
 </div>
