@@ -42,8 +42,8 @@ sidebar:
     </a>
   </div>
   <div class="hex32 highlighted">
-    <a href="/cloudflake-passkey">
-      <img src="/assets/badges/cloudflake-passkey.png">
+    <a href="/cloudflare-passkey">
+      <img src="/assets/badges/cloudflare-passkey.png">
     </a>
   </div>
   <div class="hex41 opaqued">
