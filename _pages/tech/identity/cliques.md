@@ -40,8 +40,8 @@ sidebar:
     </a>
   </div>
   <div class="hex32 opaqued">
-    <a href="/identity/weboftrust/">
-      <img src="/assets/badges/weboftrust.png">
+    <a href="/cloudflake-passkey">
+      <img src="/assets/badges/cloudflake-passkey.png">
     </a>
   </div>
   <div class="hex41 opaqued">
@@ -55,8 +55,8 @@ sidebar:
     </a>
   </div>
   <div class="hex52 opaqued">
-    <a href="/garner/">
-      <img src="/assets/badges/garner.png">
+    <a href="/identity/weboftrust/">
+      <img src="/assets/badges/weboftrust.png">
     </a>
   </div>
   <div class="hex61 opaqued">
@@ -67,11 +67,6 @@ sidebar:
   <div class="hex71 opaqued">
     <a href="/identity/ppp/">
       <img src="/assets/badges/ppp.png">
-    </a>
-  </div>
-  <div class="hex72 opaqued">
-    <a href="https://learningxids.blockchaincommons.com/">
-      <img src="/assets/badges/learning-xids.png">
     </a>
   </div>
 </div>

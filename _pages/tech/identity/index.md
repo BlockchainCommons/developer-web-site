@@ -43,8 +43,8 @@ sidebar:
     </a>
   </div>
   <div class="hex32">
-    <a href="/identity/weboftrust/">
-      <img src="/assets/badges/weboftrust.png">
+    <a href="/cloudflake-passkey">
+      <img src="/assets/badges/cloudflake-passkey.png">
     </a>
   </div>
   <div class="hex41">
@@ -57,9 +57,9 @@ sidebar:
       <img src="/assets/badges/cliques.png">
     </a>
   </div>
-  <div class="hex52 opaqued">
-    <a href="/garner/">
-      <img src="/assets/badges/garner.png">
+  <div class="hex52">
+    <a href="/identity/weboftrust/">
+      <img src="/assets/badges/weboftrust.png">
     </a>
   </div>
   <div class="hex61">
@@ -70,11 +70,6 @@ sidebar:
   <div class="hex71">
     <a href="/identity/ppp/">
       <img src="/assets/badges/ppp.png">
-    </a>
-  </div>
-  <div class="hex72 opaqued">
-    <a href="https://learningxids.blockchaincommons.com/">
-      <img src="/assets/badges/learning-xids.png">
     </a>
   </div>
 </div>
@@ -107,6 +102,15 @@ For more see:
 * [**SSI**](/ssi/)
 * [**The Path to Self-Sovereign Identity**](https://www.lifewithalacrity.com/article/the-path-to-self-soverereign-identity/) (Blog)
 * [**Revisiting SSI**](https://revisitingssi.com/) (Website)
+
+## ![](/assets/badges/cloudflare-passkey.png) Cloudflare Passkey
+
+**Passkey Identity.** A passkey-only identity system, meant
+to improve the diversity of authentication, for use with web apps, built on Cloudflare Workers and Durable Objects.
+
+For more see:
+
+* [**Cloudflare Passkey**](/cloudflare-passkey/)
 
 ## ![](/assets/badges/xid.png) XIDs
 
@@ -188,19 +192,6 @@ For more see:
 * [**Public Participation Profiles**](/identity/ppp/)
 * [**Amira Engagement Model**](https://w3c-ccg.github.io/amira/) (W3C)
 
-_Also See:_
-{: .notice--info}
-
-## ![](/assets/badges/cloudflare-passkey.png) Cloudflare Passkey
-
-**Passkey Identity.** A passkey-only identity system, meant
-to improve the diversity of authentication, for use with web apps, built on Cloudflare Workers and Durable Objects.
-
-For more see:
-
-* [**Cloudflare Passkey**](/cloudflare-passkey/)
-
-
-_Also linked from the page, the [Learning XIDs from the Command Line](https://learningxids.blockchaincommons.com/) tutorial from [courses](https://developer.blockchaincommons.com/courses/) and the [Garner](/garner/) self-sovereign identity document service from [secure commo](/secure-comm/)._
+_Also see the [Learning XIDs from the Command Line](https://learningxids.blockchaincommons.com/) tutorial from [courses](https://developer.blockchaincommons.com/courses/) and the [Garner](/garner/) self-sovereign identity document service from [secure commo](/secure-comm/)._
 {: .notice--info}
 
