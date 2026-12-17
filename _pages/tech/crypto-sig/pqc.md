@@ -13,6 +13,7 @@ classes:
 permalink: /pqc/
 sidebar:
   nav:
+    - pqc
     - signatures
     - technology
 ---
