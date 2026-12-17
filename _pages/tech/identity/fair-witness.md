@@ -56,7 +56,7 @@ sidebar:
       <img src="/assets/badges/cliques.png">
     </a>
   </div>
-  <div class="hex32">
+  <div class="hex52">
     <a href="/identity/weboftrust/">
       <img src="/assets/badges/weboftrust.png">
     </a>
