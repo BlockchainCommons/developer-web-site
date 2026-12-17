@@ -535,6 +535,15 @@ openintegrity:
       url: /open-integrity/
     - title: "OI Forge"
       url: /open-integrity/forge/
+pqc:
+  - title: Post-Quantum Crypto
+    children:
+    - title: "PQC Home"
+      url: /pqc/
+    - title: "PQC FAQ"
+      url: /pqc/faq/
+    - title: "PQC & Blockchain Commons"
+      url: /pqc/envelope/
 chains: 
   - title: Blockchains
     children:
