@@ -223,3 +223,8 @@ https://github.com/BlockchainCommons/Research/blob/master/papers/bcr-2020-006-ur
 * [**Gordian Seed Tool**](https://github.com/BlockchainCommons/GordianSeedTool-iOS) (iOS)
 * [**seedtool-cli**](https://github.com/BlockchainCommons/seedtool-cli) (CLI)
 * [**URDemo**](https://github.com/BlockchainCommons/URDemo)
+
+**Browser Libraries:**
+
+* [**ur-scanner**](https://github.com/nkwib/ur-scanner) (scans Animated QRs with the camera, built on bc-ur for TS)
+* [**ur-scanner Live Demo**](https://ur-scanner.pages.dev/)
